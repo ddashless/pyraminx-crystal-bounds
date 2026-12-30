@@ -1,0 +1,142 @@
+conv 3fd5f5e1fffff 3ffffffffffff old 2341011456 new 2341011456 base 0
+conv 3fd5f5e1fffff 3ffffffffffff old 2341011456 new 2341011456 base 0
+stage 3fd5f5e1fffff to 3ffffffffffff: numbers 2341011456 turns and detours 1561
+depths to 28, claims left for the long list 5786547, time 301
+long list: 100796 words
+long list: shown 5786547 of 5786547, tries 5.71e+10
+CHECKED last 3fd5f5e1fffff states 46448640 V max 26 time 2295
+conv 3fd5b400fffff 3fd5f5e1fffff old 476985600 new 476985600 base 0
+conv 3fd5b400fffff 3fd5f5e1fffff old 476985600 new 476985600 base 0
+stage 3fd5b400fffff to 3fd5f5e1fffff: numbers 476985600 turns and detours 1312
+states 230630400 deepest 33 time 263
+long list: 213270 words
+long list: shown 8867397 of 9184128, tries 1.07e+11
+time 1629
+round 0: plain 221399705 by a neighbour 46567 to search 316731, hard states of the next stage 11249421, time 1629
+searched 316731 solutions 2.8 each, not shown 0, time 1745
+CHECKED 3fd5b400fffff 3fd5f5e1fffff states 230630400 V 26..55 time 1746
+conv 3fd5b400fff00 3fd5b400fffff old 1234517760 new 1234517760 base 8
+stage 3fd5b400fff00 to 3fd5b400fffff: numbers 1234517760 turns and detours 2756
+states 44089920 deepest 13 time 204
+round 0: plain 36922801 by a neighbour 0 to search 7167119, hard states of the next stage 347111, time 225
+  1277376 of 7167119, time 345
+  2407104 of 7167119, time 465
+  3447488 of 7167119, time 585
+  4479744 of 7167119, time 705
+  5472064 of 7167119, time 825
+  6450048 of 7167119, time 945
+searched 7167119 solutions 1.1 each, not shown 0, time 1039
+CHECKED 3fd5b400fff00 3fd5b400fffff states 44089920 V 55..66 time 1041
+conv 3ed5a000ffc00 3fd5b400fff00 old 31726080 new 31726080 base 20
+stage 3ed5a000ffc00 to 3fd5b400fff00: numbers 31726080 turns and detours 2050
+states 31726080 deepest 14 time 113
+round 0: plain 31726080 by a neighbour 0 to search 0, hard states of the next stage 0, time 117
+searched 0 solutions 0.0 each, not shown 0, time 118
+CHECKED 3ed5a000ffc00 3fd5b400fff00 states 31726080 V 66..80 time 118
+conv 3ad50000ff000 3ed5a000ffc00 old 75841920 new 75841920 base 33
+stage 3ad50000ff000 to 3ed5a000ffc00: numbers 75841920 turns and detours 964
+states 75841920 deepest 13 time 168
+round 0: plain 75692791 by a neighbour 0 to search 149129, hard states of the next stage 863, time 169
+searched 149129 solutions 1.0 each, not shown 0, time 177
+CHECKED 3ad50000ff000 3ed5a000ffc00 states 75841920 V 80..91 time 177
+conv 2ad00000fc000 3ad50000ff000 old 159134976 new 159134976 base 43
+stage 2ad00000fc000 to 3ad50000ff000: numbers 159134976 turns and detours 412
+states 159134976 deepest 12 time 203
+round 0: plain 159133697 by a neighbour 0 to search 1279, hard states of the next stage 11273483, time 203
+  669 of 1279, time 324
+searched 1279 solutions 68.6 each, not shown 0, time 410
+CHECKED 2ad00000fc000 3ad50000ff000 states 159134976 V 91..103 time 410
+stage 2a900000f8000 to 2ad00000fc000: numbers 2250 turns and detours 108
+states 2250 deepest 5 time 0
+CHECKED plain 2a900000f8000 2ad00000fc000 states 2250 max 5
+stage 0a000000e0000 to 2a900000f8000: numbers 384943104 turns and detours 106
+states 384943104 deepest 12 time 107
+CHECKED plain 0a000000e0000 2a900000f8000 states 384943104 max 12
+stage 0000000080000 to 0a000000e0000: numbers 10711440 turns and detours 48
+states 10711440 deepest 8 time 1
+CHECKED plain 0000000080000 0a000000e0000 states 10711440 max 8
+ALLDONE
+conv 2a900000f8000 2ad00000fc000 old 2250 new 2250 base 104
+stage 2a900000f8000 to 2ad00000fc000: numbers 2250 turns and detours 3058
+states 2250 deepest 5 time 0
+round 0: plain 407 by a neighbour 831 to search 1012, hard states of the next stage 3474821, time 0
+searched 1012 solutions 36.7 each, not shown 0, time 8
+CHECKED 2a900000f8000 2ad00000fc000 states 2250 V 104..107 time 8
+conv 0a000000e0000 2a900000f8000 old 384943104 new 384943104 base 111
+stage 0a000000e0000 to 2a900000f8000: numbers 384943104 turns and detours 160
+states 384943104 deepest 12 time 143
+round 0: plain 384888197 by a neighbour 1 to search 54906, hard states of the next stage 261, time 144
+searched 54906 solutions 7.3 each, not shown 0, time 147
+CHECKED 0a000000e0000 2a900000f8000 states 384943104 V 111..118 time 148
+conv 0000000080000 0a000000e0000 old 10711440 new 10711440 base 118
+stage 0000000080000 to 0a000000e0000: numbers 10711440 turns and detours 48
+states 10711440 deepest 8 time 1
+round 0: plain 699911 by a neighbour 8133268 to search 1878261, hard states of the next stage 43906517, time 3
+  8000 of 1878261, time 132
+  19840 of 1878261, time 261
+conv 0000000080000 0a000000e0000 old 10711440 new 10711440 base 124
+stage 0000000080000 to 0a000000e0000: numbers 10711440 turns and detours 48
+states 10711440 deepest 8 time 1
+round 0: plain 5216628 by a neighbour 0 to search 5494812, hard states of the next stage 43906517, time 2
+  33280 of 5494812, time 126
+conv 0000000080000 0a000000e0000 old 10711440 new 10711440 base 124
+stage 0000000080000 to 0a000000e0000: numbers 10711440 turns and detours 48
+states 10711440 deepest 8 time 1
+round 0: plain 5216628 by a neighbour 0 to search 5494812, hard states of the next stage 43906517, time 2
+row list 5: 43906517 in 2448 rows
+  96448 of 5494812, time 127
+  199296 of 5494812, time 247
+conv 0000000080000 0a000000e0000 old 10711440 new 10711440 base 124
+stage 0000000080000 to 0a000000e0000: numbers 10711440 turns and detours 48
+states 10711440 deepest 8 time 1
+round 0: plain 5216628 by a neighbour 0 to search 5494812, hard states of the next stage 43906517, time 2
+row list 5: 43906517 in 2448 rows
+  81152 of 5494812, time 127
+  167936 of 5494812, time 248
+conv 0000000080000 0a000000e0000 old 10711440 new 10711440 base 124
+stage 0000000080000 to 0a000000e0000: numbers 10711440 turns and detours 48
+states 10711440 deepest 8 time 1
+round 0: plain 5216628 by a neighbour 0 to search 5494812, hard states of the next stage 43906517, time 2
+row list 5: 43906517 in 2448 rows
+  89856 of 5494812, time 126
+  184320 of 5494812, time 246
+conv 0000000080000 0a000000e0000 old 10711440 new 10711440 base 124
+stage 0000000080000 to 0a000000e0000: numbers 10711440 turns and detours 48
+states 10711440 deepest 8 time 1
+round 0: plain 5216628 by a neighbour 0 to search 5494812, hard states of the next stage 43906517, time 2
+row list 5: 43906517 in 2448 rows
+  102848 of 5494812, time 126; long ones 1129: words 22 s, rows 452 s, left over 1034409
+conv 0000000080000 0a000000e0000 old 10711440 new 10711440 base 124
+stage 0000000080000 to 0a000000e0000: numbers 10711440 turns and detours 48
+states 10711440 deepest 8 time 1
+round 0: plain 5216628 by a neighbour 0 to search 5494812, hard states of the next stage 43906517, time 2
+row list 5: 43906517 in 2448 rows
+  201152 of 5494812, time 128; long ones 1952: words 34 s, rows 435 s, left over 1685024
+  425088 of 5494812, time 249; long ones 3959: words 68 s, rows 869 s, left over 3252541
+  636352 of 5494812, time 369; long ones 6042: words 102 s, rows 1304 s, left over 4935411
+  883584 of 5494812, time 489; long ones 8037: words 137 s, rows 1738 s, left over 6602186
+  1106112 of 5494812, time 609; long ones 10086: words 171 s, rows 2172 s, left over 8621599
+  1333248 of 5494812, time 729; long ones 12269: words 206 s, rows 2606 s, left over 10461310
+  1518400 of 5494812, time 849; long ones 14346: words 240 s, rows 3042 s, left over 12035885
+  1700416 of 5494812, time 969; long ones 16378: words 275 s, rows 3478 s, left over 13842910
+  1924928 of 5494812, time 1090; long ones 18393: words 309 s, rows 3912 s, left over 15657360
+  2152000 of 5494812, time 1210; long ones 20313: words 343 s, rows 4347 s, left over 17306459
+  2319808 of 5494812, time 1330; long ones 22216: words 377 s, rows 4784 s, left over 18972621
+  2501248 of 5494812, time 1450; long ones 24339: words 412 s, rows 5219 s, left over 20673560
+  2712128 of 5494812, time 1570; long ones 26443: words 447 s, rows 5654 s, left over 22512347
+  2879040 of 5494812, time 1690; long ones 28170: words 480 s, rows 6090 s, left over 23990903
+  3047744 of 5494812, time 1810; long ones 29698: words 512 s, rows 6530 s, left over 25242997
+  3269504 of 5494812, time 1930; long ones 31670: words 546 s, rows 6964 s, left over 26801439
+  3515392 of 5494812, time 2050; long ones 33709: words 580 s, rows 7397 s, left over 28498293
+  3789248 of 5494812, time 2170; long ones 35819: words 615 s, rows 7830 s, left over 30364701
+  3940352 of 5494812, time 2290; long ones 37964: words 650 s, rows 8266 s, left over 32094056
+  4165952 of 5494812, time 2411; long ones 40128: words 685 s, rows 8702 s, left over 33972523
+  4400896 of 5494812, time 2531; long ones 42262: words 719 s, rows 9135 s, left over 35807940
+  4620608 of 5494812, time 2651; long ones 44452: words 754 s, rows 9570 s, left over 37494545
+  4876864 of 5494812, time 2771; long ones 46505: words 789 s, rows 10002 s, left over 39290353
+  5026368 of 5494812, time 2891; long ones 48595: words 823 s, rows 10439 s, left over 41166308
+  5224640 of 5494812, time 3011; long ones 50722: words 858 s, rows 10874 s, left over 42766968
+  5435264 of 5494812, time 3131; long ones 52951: words 893 s, rows 11309 s, left over 44579031
+searched 5494812 solutions 1.8 each, not shown 0, time 3157
+CHECKED 0000000080000 0a000000e0000 states 10711440 V 124..124 time 3157
+ALLDONE

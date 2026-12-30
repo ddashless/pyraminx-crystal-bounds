@@ -1,0 +1,26 @@
+# Detour lists: ./macgen MASK LENGTH writes mac/MASK.txt (run in the folder of the metric, mkdir mac first).
+# LENGTH counts turns of any size, in both metrics. The first stage, 0000000080000, has no list: its file is empty.
+# Checked on 2026-12-29 against the kept lists: longest word = LENGTH in each; number of words given after #.
+
+# Face turns, 124. stage.h calls macgen by itself for a missing list, with lengths 4 to 8;
+# the last two lists were made by hand with 9 and 10. The older 137 used 8 for these two.
+touch mac/0000000080000.txt
+./macgen 0a000000e0000 4   # 3936
+./macgen 2a900000f8000 5   # 22550
+./macgen 2ad00000fc000 5   # 32010
+./macgen 3ad50000ff000 8   # 9865398
+./macgen 3ed5a000ffc00 8   # 2433868
+./macgen 3fd5b400fff00 8   # 226611
+./macgen 3fd5b400fffff 9   # 213270
+./macgen 3fd5f5e1fffff 10   # 100796
+
+# Fifth turns, 162 and 161. macgen from fifth/; same lengths except 7 for 3ad50000ff000.
+touch mac/0000000080000.txt
+./macgen 0a000000e0000 4   # 3936
+./macgen 2a900000f8000 5   # 22550
+./macgen 2ad00000fc000 5   # 32010
+./macgen 3ad50000ff000 7   # 729242
+./macgen 3ed5a000ffc00 8   # 2433868
+./macgen 3fd5b400fff00 8   # 226611
+./macgen 3fd5b400fffff 9   # 213270
+./macgen 3fd5f5e1fffff 10   # 100796

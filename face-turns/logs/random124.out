@@ -1,0 +1,11 @@
+stage 0 0000000080000 done, most tries 0
+stage 1 0a000000e0000 done, most tries 0
+stage 2 2a900000f8000 done, most tries 13
+stage 3 2ad00000fc000 done, most tries 0
+stage 4 3ad50000ff000 done, most tries 0
+stage 5 3ed5a000ffc00 done, most tries 0
+stage 6 3fd5b400fff00 done, most tries 38
+stage 7 3fd5b400fffff done, most tries 0
+stage 8 3fd5f5e1fffff done, most tries 0
+DOWN 200 positions, 0 bad, mean length 101.3, longest 111, largest bound 124
+replayed 200 bad 0 longest 111 mean 101.26

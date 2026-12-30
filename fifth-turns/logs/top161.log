@@ -1,0 +1,22 @@
+B 384943104 states V 146..153
+states 10711440 of 10711440 raw 10711440 gens 48
+A max 11 gens 48 time 1
+cap 161 common 152 expected 11699 s
+start thresholds: 4:6 5:6 6:6 7:6 8:6 9:6 10:5 11:4
+rows 7402752 x 56, bitmaps done 5
+level 0 at 5, searched 0
+level 1 at 5, searched 0
+level 2 at 5, searched 0
+level 3 at 5, searched 0
+level 4 at 5, searched 0
+level 5 at 7, searched 6514
+level 6 at 19, searched 42738
+level 7 at 77, searched 205252
+level 8 at 258, searched 628526
+level 9 at 308, searched 857909
+level 10 at 310, searched 860226
+level 11 at 3025, searched 1036066
+inherited 9674472 searched 1036111; seconds per depth 4:2 5:12 6:58 7:181 8:50 9:2 10:2716 11:9
+search time 3029
+VJOIN 0000000080000 0a000000e0000 2a900000f8000 states 10711440 walks 99.4 V 156..162 mean 160.15 time 3035
+VHIST 0000000080000 0a000000e0000 156:2691 157:31335 158:280561 159:1633650 160:4901429 161:3860200 162:1574

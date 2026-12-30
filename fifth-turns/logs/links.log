@@ -1,0 +1,213 @@
+B 230630400 states V 0..70
+states 44089920 of 44089920 raw 1234517760 gens 2742
+A max 17 gens 2742 time 303
+cap 84 common 70 expected 240 s
+start thresholds: 0:70 1:70 2:70 3:70 4:70 5:70 6:70 7:70 8:70 9:70 10:70 11:70 12:70 13:70 14:70 15:69 16:68 17:67
+rows 11531520 x 30, bitmaps done 305
+B 230630400 states V 0..70
+states 44089920 of 44089920 raw 1234517760 gens 2742
+A max 17 gens 2742 time 220
+cap 84 common 70 expected 240 s
+start thresholds: 0:70 1:70 2:70 3:70 4:70 5:70 6:70 7:70 8:70 9:70 10:70 11:70 12:70 13:70 14:70 15:69 16:68 17:67
+rows 11531520 x 30, bitmaps done 222
+level 0 at 224, searched 0
+level 1 at 224, searched 0
+level 2 at 225, searched 0
+level 3 at 225, searched 0
+level 4 at 225, searched 0
+level 5 at 226, searched 0
+level 6 at 226, searched 0
+level 7 at 227, searched 0
+level 8 at 228, searched 0
+level 9 at 229, searched 0
+level 10 at 234, searched 0
+level 11 at 251, searched 0
+level 12 at 305, searched 0
+level 13 at 456, searched 0
+level 14 at 784, searched 0
+level 15 at 1198, searched 0
+FAILED 3fd5b400fff00
+B 230630400 states V 0..70
+B 230630400 states V 0..70
+states 44089920 of 44089920 raw 1234517760 gens 2742
+A max 17 gens 2742 time 231
+cap 84 common 70 expected 240 s
+start thresholds: 0:70 1:70 2:70 3:70 4:70 5:70 6:70 7:70 8:70 9:70 10:70 11:70 12:70 13:70 14:70 15:69 16:68 17:67
+rows 11531520 x 30, bitmaps done 232
+checkpoint: 40701879 values
+level 0 at 237, searched 0
+level 1 at 237, searched 0
+level 2 at 238, searched 0
+level 3 at 238, searched 0
+level 4 at 238, searched 0
+level 5 at 239, searched 0
+level 6 at 239, searched 0
+level 7 at 240, searched 0
+level 8 at 240, searched 0
+level 9 at 240, searched 0
+level 10 at 241, searched 0
+level 11 at 241, searched 0
+level 12 at 242, searched 0
+level 13 at 242, searched 0
+level 14 at 243, searched 0
+level 15 at 243, searched 0
+level 16 at 2348, searched 3189940
+level 17 at 2487, searched 3387995
+inherited 0 searched 3388041; seconds per depth 15:2105 16:139
+search time 2254
+VJOIN 3fd5b400fff00 3fd5b400fffff 3fd5f5e1fffff states 44089920 walks 1.0 V 70..84 mean 83.25 time 2490
+VHIST 3fd5b400fff00 3fd5b400fffff 70:1 71:4 72:12 73:40 74:160 75:664 76:2730 77:10846 78:41268 79:152591 80:549886 81:1884528 82:5677291 83:12924484 84:22845415
+ALLDONE
+B 44089920 states V 27..84
+states 31726080 of 31726080 raw 31726080 gens 1926
+A max 18 gens 1926 time 62
+cap 100 common 84 expected 1 s
+start thresholds: 0:57 1:57 2:57 3:57 4:57 5:57 6:57 7:57 8:57 9:57 10:57 11:57 12:57 13:57 14:57 15:57 16:57 17:56 18:55
+rows 14696640 x 24, bitmaps done 68
+level 0 at 68, searched 0
+level 1 at 69, searched 0
+level 2 at 69, searched 0
+level 3 at 69, searched 0
+level 4 at 69, searched 0
+level 5 at 69, searched 0
+level 6 at 69, searched 0
+level 7 at 69, searched 0
+level 8 at 69, searched 0
+level 9 at 70, searched 0
+level 10 at 74, searched 0
+level 11 at 87, searched 0
+level 12 at 119, searched 0
+level 13 at 185, searched 0
+level 14 at 289, searched 0
+level 15 at 366, searched 0
+level 16 at 381, searched 0
+level 17 at 382, searched 0
+level 18 at 398, searched 179
+inherited 31725899 searched 181; seconds per depth 8:1 9:4 10:13 11:32 12:65 13:104 14:77 15:16 17:15 18:2
+search time 331
+VJOIN 3ed5a000ffc00 3fd5b400fff00 3fd5b400fffff states 31726080 walks 30.7 V 84..102 mean 96.75 time 400
+VHIST 3ed5a000ffc00 3fd5b400fff00 84:1 85:2 86:6 87:44 88:204 89:958 90:4224 91:18040 92:74006 93:283362 94:985978 95:2903775 96:7125940 97:11848391 98:7370582 99:1077171 100:33215 101:179 102:2
+B 31726080 states V 42..102
+states 75841920 of 75841920 raw 75841920 gens 940
+A max 18 gens 940 time 72
+cap 117 common 102 expected 10 s
+start thresholds: 0:60 1:60 2:60 3:60 4:60 5:60 6:60 7:60 8:60 9:60 10:60 11:60 12:60 13:60 14:60 15:60 16:59 17:58 18:57
+rows 991440 x 36, bitmaps done 72
+level 0 at 72, searched 0
+level 1 at 72, searched 0
+level 2 at 72, searched 0
+level 3 at 72, searched 0
+level 4 at 72, searched 0
+level 5 at 72, searched 0
+level 6 at 72, searched 0
+level 7 at 72, searched 0
+level 8 at 73, searched 0
+level 9 at 73, searched 0
+level 10 at 76, searched 0
+level 11 at 85, searched 0
+level 12 at 111, searched 0
+level 13 at 175, searched 0
+level 14 at 290, searched 0
+level 15 at 401, searched 0
+level 16 at 432, searched 0
+level 17 at 531, searched 267226
+level 18 at 533, searched 270242
+inherited 75571673 searched 270247; seconds per depth 9:3 10:9 11:27 12:63 13:115 14:111 15:31 16:99 17:2
+search time 461
+VJOIN 3ad50000ff000 3ed5a000ffc00 3fd5b400fff00 states 75841920 walks 1.1 V 102..118 mean 115.09 time 533
+VHIST 3ad50000ff000 3ed5a000ffc00 102:1 103:2 104:6 105:30 106:154 107:820 108:3999 109:18555 110:81959 111:345471 112:1351998 113:4578049 114:12905636 115:27138165 116:24007186 117:5409887 118:2
+B 75841920 states V 60..118
+states 159134976 of 159134976 raw 159134976 gens 386
+A max 16 gens 386 time 59
+cap 132 common 118 expected 12 s
+start thresholds: 0:58 1:58 2:58 3:58 4:58 5:58 6:58 7:58 8:58 9:58 10:58 11:58 12:58 13:58 14:58 15:57 16:56
+rows 1995840 x 42, bitmaps done 60
+level 0 at 60, searched 0
+level 1 at 60, searched 0
+level 2 at 60, searched 0
+level 3 at 60, searched 0
+level 4 at 60, searched 0
+level 5 at 60, searched 0
+level 6 at 60, searched 0
+level 7 at 60, searched 0
+level 8 at 61, searched 0
+level 9 at 62, searched 0
+level 10 at 67, searched 0
+level 11 at 85, searched 0
+level 12 at 138, searched 0
+level 13 at 233, searched 0
+level 14 at 325, searched 0
+level 15 at 347, searched 0
+level 16 at 369, searched 216871
+inherited 158917808 searched 217168; seconds per depth 8:1 9:5 10:19 11:53 12:95 13:91 14:23 15:21 16:1
+search time 310
+VJOIN 2ad00000fc000 3ad50000ff000 3ed5a000ffc00 states 159134976 walks 1.1 V 118..133 mean 130.13 time 370
+VHIST 2ad00000fc000 3ad50000ff000 118:1 119:2 120:8 121:72 122:421 123:2347 124:13517 125:76145 126:401945 127:1930601 128:8001591 129:26737995 130:60033221 131:52375608 132:9561237 133:265
+ALLDONE
+B 159134976 states V 74..133
+states 2250 of 2250 raw 2250 gens 3028
+A max 8 gens 3028 time 0
+cap 136 common 74 expected 49 s
+start thresholds: 4:58 5:57 6:56 7:55 8:54
+rows 3616704 x 48, bitmaps done 3
+level 0 at 3, searched 0
+level 1 at 3, searched 0
+level 2 at 3, searched 0
+level 3 at 3, searched 0
+level 4 at 3, searched 0
+level 5 at 3, searched 282
+level 6 at 27, searched 1062
+level 7 at 160, searched 1926
+level 8 at 247, searched 2137
+inherited 0 searched 2145; seconds per depth 5:23 6:133 7:88 8:11
+search time 255
+VJOIN 2a900000f8000 2ad00000fc000 3ad50000ff000 states 2250 walks 159.6 V 136..139 mean 137.52 time 258
+VHIST 2a900000f8000 2ad00000fc000 136:174 137:872 138:1065 139:139
+B 2250 states V 136..139
+states 384943104 of 384943104 raw 384943104 gens 156
+A max 15 gens 156 time 76
+cap 152 common 139 expected 12 s
+start thresholds: 8:3 9:3 10:3 11:3 12:3 13:3 14:2 15:1
+rows 45 x 50, bitmaps done 76
+level 0 at 76, searched 0
+level 1 at 76, searched 0
+level 2 at 76, searched 0
+level 3 at 76, searched 0
+level 4 at 76, searched 0
+level 5 at 76, searched 0
+level 6 at 76, searched 0
+level 7 at 77, searched 0
+level 8 at 77, searched 0
+level 9 at 79, searched 0
+level 10 at 87, searched 0
+level 11 at 118, searched 0
+level 12 at 202, searched 0
+level 13 at 307, searched 0
+level 14 at 335, searched 0
+level 15 at 380, searched 321153
+inherited 384245845 searched 321196; seconds per depth 8:2 9:8 10:31 11:84 12:105 13:28 14:45
+search time 305
+VJOIN 0a000000e0000 2a900000f8000 2ad00000fc000 states 384943104 walks 6.7 V 146..153 mean 150.38 time 381
+VHIST 0a000000e0000 2a900000f8000 146:376063 147:1939530 148:10472002 149:46099609 150:136121290 151:158780240 152:31153970 153:400
+B 384943104 states V 146..153
+states 10711440 of 10711440 raw 10711440 gens 48
+A max 11 gens 48 time 1
+cap 162 common 153 expected 10 s
+start thresholds: 4:7 5:7 6:7 7:7 8:7 9:7 10:6 11:5
+rows 7402752 x 56, bitmaps done 5
+level 0 at 5, searched 0
+level 1 at 5, searched 0
+level 2 at 5, searched 0
+level 3 at 5, searched 0
+level 4 at 5, searched 0
+level 5 at 5, searched 0
+level 6 at 5, searched 0
+level 7 at 5, searched 0
+level 8 at 5, searched 0
+level 9 at 6, searched 0
+level 10 at 7, searched 0
+level 11 at 8, searched 175840
+inherited 10534698 searched 175885; seconds per depth 11:1
+search time 4
+VJOIN 0000000080000 0a000000e0000 2a900000f8000 states 10711440 walks 1.2 V 156..162 mean 161.13 time 9
+VHIST 0000000080000 0a000000e0000 156:857 157:6514 158:50025 159:328854 160:1631027 161:4834659 162:3859504

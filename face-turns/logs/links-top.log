@@ -1,0 +1,50 @@
+# Printed output of the first program (vjoin.cpp) for the top three links of the 124.
+# The runs printed to the terminal, not to a file; copied on 2026-12-29 from the saved record of that output.
+# Chain c1.txt; each run was: ./vjoin S M E V_next output budget tries
+
+## KF=4 WORK=6e10 ./vjoin 2a900000f8000 2ad00000fc000 3ad50000ff000 D4/2ad00000fc000 D4/2a900000f8000 300 40
+B 159134976 states V 43..103
+states 2250 of 2250 raw 2250 gens 3058
+A max 5 gens 3058 time 1
+cap 104 common 43 expected 51 s
+start thresholds: 2:59 3:58 4:57 5:56
+rows 3616704 x 48, bitmaps done 4
+inherited 0 searched 2241; seconds per depth 3:12 4:244 5:201
+search time 457
+VJOIN 2a900000f8000 2ad00000fc000 3ad50000ff000 states 2250 walks 56.9 V 104..107 mean 106.03 time 461
+VHIST 2a900000f8000 2ad00000fc000 104:17 105:161 106:1811 107:261
+
+## KF=8 WORK=6e10 ./vjoin 0a000000e0000 2a900000f8000 2ad00000fc000 D4/2a900000f8000 D4/0a000000e0000 300 40
+## KF=12 WORK=6e10 ./vjoin 0000000080000 0a000000e0000 2a900000f8000 D4/0a000000e0000 D4/0000000080000 600 60   (gives 125)
+B 2250 states V 104..107
+states 384943104 of 384943104 raw 384943104 gens 160
+A max 12 gens 160 time 157
+cap 117 common 107 expected 2 s
+start thresholds: 5:3 6:3 7:3 8:3 9:3 10:3 11:2 12:1
+rows 45 x 50, bitmaps done 157
+inherited 384874287 searched 55180; seconds per depth 6:5 7:33 8:135 9:331 10:112 11:15
+search time 634
+VJOIN 0a000000e0000 2a900000f8000 2ad00000fc000 states 384943104 walks 6.0 V 111..118 mean 115.80 time 791
+VHIST 0a000000e0000 2a900000f8000 111:13637 112:150005 113:1588724 114:14170074 115:88376182 116:236737965 117:43906243 118:274
+B 384943104 states V 111..118
+states 10711440 of 10711440 raw 10711440 gens 48
+A max 8 gens 48 time 1
+cap 125 common 117 expected 410 s
+start thresholds: 0:6 1:6 2:6 3:6 4:6 5:6 6:6 7:6 8:6
+rows 7402752 x 56, bitmaps done 7
+inherited 8186671 searched 2524769; seconds per depth 4:4 5:42 6:159 7:5
+search time 211
+VJOIN 0000000080000 0a000000e0000 2a900000f8000 states 10711440 walks 20.0 V 118..125 mean 123.51 time 218
+VHIST 0000000080000 0a000000e0000 118:1 119:43 120:1208 121:26582 122:458939 123:4326088 124:5843365 125:55214
+
+## KF=2 WORK=6e10 ./vjoin 0000000080000 0a000000e0000 2a900000f8000 D4/0a000000e0000 D4/top124 100000 1500   (gives 124)
+B 384943104 states V 111..118
+states 10711440 of 10711440 raw 10711440 gens 48
+A max 8 gens 48 time 2
+cap 124 common 111 expected 3637 s
+start thresholds: 7:6 8:5
+rows 7402752 x 56, bitmaps done 8
+inherited 0 searched 5494812; seconds per depth 7:49 8:1107
+search time 1157
+VJOIN 0000000080000 0a000000e0000 2a900000f8000 states 10711440 walks 1.7 V 124..124 mean 124.00 time 1165
+VHIST 0000000080000 0a000000e0000 124:10711440
